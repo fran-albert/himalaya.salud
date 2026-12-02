@@ -11,6 +11,17 @@ export type Novedad = {
 // Una entrada por versión publicada de la app, la más nueva primero.
 export const novedades: Novedad[] = [
   {
+    version: "1.0.4",
+    month: "2026-11",
+    title: "Contratá SOS Protegete por tu cuenta",
+    items: [
+      "Ahora podés contratar SOS Protegete por tu cuenta: creás tu cuenta, elegís el plan mensual o anual y activás tu botón de emergencia.",
+      "Antes de pagar ves todo lo que incluye el plan.",
+      "Si salís de la app, a los 15 segundos vuelve a abrir en Inicio, con el botón a mano.",
+      "«Mi cuenta» quedó más ordenada.",
+    ],
+  },
+  {
     version: "1.0.3",
     month: "2026-11",
     title: "Llamá al 107 o al 911 desde el SOS",
